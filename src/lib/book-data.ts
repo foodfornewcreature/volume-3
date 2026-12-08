@@ -53,7 +53,12 @@ export async function getChaptersMetadata() {
         const firstTextPara = chapterData.find(
           (item): item is Paragraph =>
             item.type === 'paragraph' &&
-            item.content.some(c => c.type === 'text' && !c.value.startsWith('images/'))
+            item.content.some(
+              c =>
+                c.type === 'text' &&
+                !c.value.startsWith('images/') &&
+                !/^https?:\/\/\S+\.(?:webp|jpe?g|png|gif|svg)(?:\?\S*)?$/i.test(c.value.trim())
+            )
         );
         if (firstTextPara) {
           summaryText = firstTextPara.content

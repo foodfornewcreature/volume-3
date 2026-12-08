@@ -182,6 +182,17 @@ export const ChapterContent: React.FC<ChapterContentProps> = ({ content, highlig
               // Handle known union members first
               if (contentPart.type === 'text') {
                 const value = contentPart.value;
+                const trimmedValue = value.trim();
+                if (/^https?:\/\/\S+\.(?:webp|jpe?g|png|gif|svg)(?:\?\S*)?$/i.test(trimmedValue)) {
+                  return (
+                    <img
+                      key={key}
+                      src={trimmedValue}
+                      alt="illustration"
+                      className="my-4 mx-auto max-w-full h-auto block"
+                    />
+                  );
+                }
                 return highlightTerm && value.toLowerCase().includes(highlightTerm.toLowerCase())
                   ? <HighlightedText key={key} text={value} highlight={highlightTerm} />
                   : <span key={key}>{value}</span>;
