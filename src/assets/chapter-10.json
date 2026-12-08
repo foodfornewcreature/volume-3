@@ -852,14 +852,6 @@
       },
       {
         "type": "eng_page",
-        "value": "[C323]"
-      },
-      {
-        "type": "eng_page",
-        "value": "[C324]"
-      },
-      {
-        "type": "eng_page",
         "value": "[C325]"
       }
     ]
@@ -891,7 +883,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/f497aaed-fa83-4b2d-97c1-c09d3078e951-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/71.webp"
       }
     ]
   },
@@ -1449,7 +1441,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/3f997bb2-468d-4d8c-a6ca-a986d837cc25-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/110.webp"
       }
     ]
   },
@@ -1842,7 +1834,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/cbd84233-85e9-41ba-9f2e-968447ecf2b8-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/137.webp"
       }
     ]
   },
@@ -2501,7 +2493,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/c5a369ce-f41c-4732-85bd-c85c45170a2a-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/192.webp"
       }
     ]
   },
@@ -2783,7 +2775,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/ef64c5e9-58c8-4649-b206-d54e2c0b94c6-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/215.webp"
       }
     ]
   },
@@ -3571,7 +3563,7 @@
     "content": [
       {
         "type": "text",
-        "value": "images/2026/11/63d29151-625a-44c1-b0be-671c66d7f9a0-book-illustration.webp"
+        "value": "https://foodfornewcreature.com/download/img/vol-3/274.webp"
       }
     ]
   },
